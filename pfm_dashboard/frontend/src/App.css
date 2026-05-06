@@ -1,0 +1,46 @@
+/* Custom animations and utilities */
+.glass-effect {
+  @apply bg-white/80 backdrop-blur-lg;
+}
+
+.dark .glass-effect {
+  @apply bg-gray-800/80;
+}
+
+.hover-scale {
+  @apply transition-transform duration-200 hover:scale-105;
+}
+
+/* Gradient text */
+.gradient-text {
+  @apply bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent;
+}
+
+/* Chart tooltip customization */
+.recharts-tooltip-wrapper {
+  @apply rounded-lg shadow-lg;
+}
+
+.recharts-default-tooltip {
+  @apply bg-white border border-gray-200 rounded-lg p-3 !important;
+}
+
+.dark .recharts-default-tooltip {
+  @apply bg-gray-800 border-gray-700 !important;
+}
+
+.recharts-tooltip-label {
+  @apply text-gray-900 font-medium !important;
+}
+
+.dark .recharts-tooltip-label {
+  @apply text-white !important;
+}
+
+.recharts-tooltip-item {
+  @apply text-gray-600 !important;
+}
+
+.dark .recharts-tooltip-item {
+  @apply text-gray-300 !important;
+}
